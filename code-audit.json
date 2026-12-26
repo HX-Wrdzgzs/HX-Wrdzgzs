@@ -1,0 +1,92 @@
+{
+  "generatedAt": "2026-12-26T06:18:27.919Z",
+  "account": "HX-Wrdzgzs",
+  "scope": "Personal + accessible organization repositories",
+  "trackedRepositoryCount": 55,
+  "repositoryCount": 38,
+  "commitCount": 908,
+  "fileCount": 1513,
+  "additions": 512797,
+  "deletions": 67130,
+  "net": 445667,
+  "excludedRepositoryCount": 1,
+  "excludedCommitCount": 2,
+  "emptyRepositoryCount": 1,
+  "skippedMergeCommitCount": 34,
+  "failedCommitFetchCount": 0,
+  "languages": [
+    {
+      "language": "Python",
+      "additions": 288705,
+      "deletions": 31610,
+      "net": 257095
+    },
+    {
+      "language": "JavaScript",
+      "additions": 74829,
+      "deletions": 6654,
+      "net": 68175
+    },
+    {
+      "language": "C",
+      "additions": 62203,
+      "deletions": 6522,
+      "net": 55681
+    },
+    {
+      "language": "Kotlin",
+      "additions": 57105,
+      "deletions": 11031,
+      "net": 46074
+    },
+    {
+      "language": "C#",
+      "additions": 14534,
+      "deletions": 3840,
+      "net": 10694
+    },
+    {
+      "language": "Vue",
+      "additions": 5618,
+      "deletions": 3198,
+      "net": 2420
+    },
+    {
+      "language": "Go",
+      "additions": 5401,
+      "deletions": 2094,
+      "net": 3307
+    },
+    {
+      "language": "TypeScript",
+      "additions": 2139,
+      "deletions": 1706,
+      "net": 433
+    },
+    {
+      "language": "Shell",
+      "additions": 1372,
+      "deletions": 326,
+      "net": 1046
+    },
+    {
+      "language": "PowerShell",
+      "additions": 522,
+      "deletions": 5,
+      "net": 517
+    },
+    {
+      "language": "SQL",
+      "additions": 369,
+      "deletions": 144,
+      "net": 225
+    }
+  ],
+  "notes": [
+    "Counts additions and deletions in source-code files from commits attributed by GitHub to this account.",
+    "This is cumulative commit activity, not the number of lines currently present in repositories.",
+    "Backup snapshots, generated/dependency directories, upstream-sync commits, merge commits, and the imported UV-K5 baseline are excluded.",
+    "Forked repositories are included only for commits authored by this account; upstream code is not attributed to this account.",
+    "The audit generator itself is excluded from the totals."
+  ]
+}
